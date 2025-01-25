@@ -1,1 +1,0 @@
-Welcome to the hexo-theme-acorn-ext wiki!
