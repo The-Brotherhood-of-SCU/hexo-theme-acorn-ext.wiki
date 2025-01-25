@@ -1,4 +1,4 @@
 welcome to Acorn-ext wiki!
 
-- [Config](Config.md)
+- Config
 - Index Page
